@@ -15,7 +15,7 @@ Bộ khung dựng dự án web fullstack từ con số không: chốt nghiệp v
 | #   | Giai đoạn                 | Kết quả chính                                                               | Công cụ                 | Trạng thái kit |
 | --- | ------------------------- | --------------------------------------------------------------------------- | ----------------------- | -------------- |
 | 0   | Khung của bộ kit          | `KIT.md`, `AGENTS.md`, `CLAUDE.md`, quy ước `status`                        |                         | Đã có          |
-| 1   | Chốt nghiệp vụ            | `PRODUCT.md`, `business-rules.md`, `enum.md`, `rbac-matrix.md`, user stories | `/kickoff`              | Đã có          |
+| 1   | Chốt nghiệp vụ            | `PRODUCT.md`, `business-rules.md`, `enum.md`, `rbac-matrix.md`, user stories | `/kickoff`, `/challenge` | Đã có         |
 | 2   | Chọn công nghệ            | `STACK.md`, ADR cho từng lựa chọn lớn                                        | `/tech-decision`        | Đã có          |
 | 3   | Kiến trúc                 | `system-architecture.md`, `api-spec.md`, `database-design.md`, sơ đồ         | `/architecture`, `/adr`, `/new-module` | Đã có |
 | 4   | Hệ thống agent            | `.agents/rules`, `skills`, `agents`, `hooks.json`; `.claude/` sinh tự động   | `sync-agents.mjs`       | Đã có          |
@@ -28,8 +28,9 @@ Bộ khung dựng dự án web fullstack từ con số không: chốt nghiệp v
 1. Tạo repo từ template: bật "Template repository" trong Settings của repo kit, rồi bấm **Use this template** hoặc chạy `gh repo create <ten-du-an> --template NamIvsb02/project-template`.
 2. Chạy `node scripts/setup.mjs` để kiểm tra công cụ, tạo `.env` và bật hook pre-commit. Chi tiết ở `SETUP.md`.
 3. Mở repo mới trong Antigravity hoặc Claude Code, gõ `/kickoff`. Agent sẽ hỏi theo từng nhóm câu hỏi và điền tài liệu giai đoạn 1.
-4. Đọc lại các file vừa điền, sửa nếu cần, rồi tự đổi `status: draft` thành `status: approved`.
-5. Sang giai đoạn tiếp theo.
+4. Gõ `/challenge` để agent phản biện bộ tài liệu: tìm mâu thuẫn, chỗ thiếu, chỗ mơ hồ và hỏi ngược để chốt từng điểm.
+5. Đọc lại các file vừa điền, sửa nếu cần, rồi tự đổi `status: draft` thành `status: approved`.
+6. Sang giai đoạn tiếp theo.
 
 ## Tài liệu giai đoạn 1
 
